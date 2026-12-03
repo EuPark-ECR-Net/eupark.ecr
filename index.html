@@ -47,11 +47,11 @@ header {
 }
 
 .logo img {
-    height: 95px;
+    height: 120px;
     width: auto;
-    max-width: 260px;
-    display: block;
+    max-width: 300px;
     object-fit: contain;
+    display: block;
 }
 
 nav {
@@ -73,24 +73,17 @@ nav a:hover {
 
 /* HERO / BANNER */
 
-.hero {
-    min-height: 420px;
-    background-image:
-        linear-gradient(
-            rgba(18,54,90,0.30),
-            rgba(18,54,90,0.30)
-        ),
-        url("eupark-banner.png");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 65px 20px;
-    color: white;
-}
+<section class="hero">
+    <img src="eupark-banner.png" alt="EuPark-ECR network banner" class="hero-banner">
+
+    <div class="hero-text">
+        <h1>European Early-Career Parkinson's Research Network</h1>
+        <p>
+            Connecting early-career researchers across Europe
+            to advance Parkinson's disease research.
+        </p>
+    </div>
+</section>
 
 .hero h1 {
     font-size: 48px;
@@ -271,14 +264,18 @@ footer a {
 
 @media (max-width: 750px) {
     .logo img {
-        height: 75px;
-        max-width: 220px;
+        height: 85px;
+        max-width: 230px;
+    }
+
+    .hero-text h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-banner {
+        max-height: 220px;
     }
 }
-
-    .logo img {
-        height: 55px;
-    }
 
     nav {
         flex-wrap: wrap;
@@ -291,21 +288,34 @@ footer a {
     }
 
     .hero {
-        min-height: 330px;
-    }
+    background: white;
+    padding: 20px 0 40px;
+    text-align: center;
+}
 
-    .hero h1 {
-        font-size: 34px;
-    }
+.hero-banner {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    display: block;
+}
 
-    .hero h2 {
-        font-size: 18px;
-    }
+.hero-text {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    color: #12365A;
+}
 
-    section {
-        padding: 55px 7%;
-    }
+.hero-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
 
+.hero-text p {
+    font-size: 1.15rem;
+    color: #20A6A1;
+    line-height: 1.6;
 }
 
 </style>
