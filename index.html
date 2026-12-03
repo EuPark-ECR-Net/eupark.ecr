@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EuPark-ECR | European Early-Career Parkinson's Research Network</title>
+
+<style>
+
+:root {
+    --navy: #12365A;
+    --turquoise: #20A6A1;
+    --turquoise-light: #E8F7F6;
+    --text: #263746;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FFFFFF;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #FFFFFF;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #E8EEEE;
+}
+
+.logo img {
+    height: 65px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--turquoise);
+}
+
+/* HERO / BANNER */
+
+.hero {
+    position: relative;
+    min-height: 390px;
+    background-image:
+        linear-gradient(
+            rgba(18,54,90,0.65),
+            rgba(18,54,90,0.65)
+        ),
+        url("eupark-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 65px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 780px;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    background: var(--turquoise);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--navy);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 10%;
+    background: white;
+}
+
+section h2 {
+    text-align: center;
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section-intro {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* TURQUOISE UNDERLINE */
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--turquoise);
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border: 1px solid #E2EEEE;
+    border-radius: 8px;
+    border-top: 4px solid var(--turquoise);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(18,54,90,0.09);
+}
+
+.card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+/* TEAM */
+
+.team {
+    background: white;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.team-card strong {
+    color: var(--turquoise);
+}
+
+/* ACTIVITIES */
+
+.activities {
+    background: white;
+}
+
+/* JOIN */
+
+.join {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+}
+
+.join h2 {
+    color: white;
+}
+
+.join h2::after {
+    background: var(--turquoise);
+}
+
+.join p {
+    max-width: 780px;
+    margin: auto;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: white;
+}
+
+.contact a {
+    color: var(--turquoise);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 28px;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo img {
+        height: 55px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 330px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+    <div class="logo">
+        <img src="eupark-logo.png" alt="EuPark-ECR Logo">
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About us</a>
+        <a href="#team">Our team</a>
+        <a href="#activities">Activities</a>
+        <a href="#join">Join us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOMEPAGE BANNER -->
+
+<section class="hero" id="home">
+
+    <h1>EuPark-ECR</h1>
+
+    <h2>
+        European Early-Career Parkinson's Research Network
+    </h2>
+
+    <p>
+        Connecting early-career researchers across Europe
+        to advance Parkinson's disease research through
+        scientific exchange, collaboration and networking.
+    </p>
+
+    <a href="#join" class="button">
+        Become a member
+    </a>
+
+</section>
+
+
+<!-- ABOUT US -->
+
+<section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <div class="section-intro">
+
+        <p>
+            EuPark-ECR is a European network bringing together
+            early-career researchers working in Parkinson's
+            disease and related neurodegenerative disorders.
+        </p>
+
+        <p style="margin-top:15px;">
+            Our mission is to build an inclusive and collaborative
+            community that supports scientific exchange,
+            professional development and new research
+            collaborations across Europe.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>
+                To establish a strong European community of
+                early-career Parkinson's researchers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Scientific Exchange</h3>
+            <p>
+                Share knowledge, research ideas and expertise
+                across different scientific disciplines.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Collaboration</h3>
+            <p>
+                Create opportunities for networking,
+                scientific exchanges and collaborative projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Career Development</h3>
+            <p>
+                Support researchers through training,
+                mentorship and professional development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ORGANISING TEAM -->
+
+<section class="team" id="team">
+
+    <h2>Organising Team</h2>
+
+    <p class="section-intro">
+        EuPark-ECR is coordinated by an international team
+        of early-career researchers committed to building
+        an active and collaborative European community.
+    </p>
+
+    <div class="cards">
+
+        <div class="card team-card">
+            <h3>Shubhra</h3>
+            <p><strong>Network Coordination</strong></p>
+            <p>
+                Overall coordination, network development
+                and scientific activities.
+            </p>
+        </div>
+
+        <div class="card team-card">
+            <h3>Elena</h3>
+            <p><strong>Scientific Activities</strong></p>
+            <p>
+                Webinars, journal clubs and scientific training.
+            </p>
+        </div>
+
+        <div class="card team-card">
+            <h3>Alessia</h3>
+            <p><strong>Communication & Outreach</strong></p>
+            <p>
+                Network communication, outreach and
+                community engagement.
+            </p>
+        </div>
+
+        <div class="card team-card">
+            <h3>Marcello</h3>
+            <p><strong>Networking & Communication</strong></p>
+            <p>
+                Networking activities, outreach and
+                community development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ACTIVITIES -->
+
+<section class="activities" id="activities">
+
+    <h2>Our Activities</h2>
+
+    <p class="section-intro">
+        We aim to create an active platform for scientific
+        interaction, learning and collaboration.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Journal Clubs</h3>
+            <p>
+                Regular online discussions of recent and
+                exciting publications in Parkinson's research.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Webinars</h3>
+            <p>
+                Talks from invited experts covering emerging
+                topics in Parkinson's disease research.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Training & Tutorials</h3>
+            <p>
+                Practical sessions to exchange knowledge,
+                learn new techniques and develop research skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Scientific Networking</h3>
+            <p>
+                Connect with researchers, exchange ideas
+                and develop new collaborations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Research Exchanges</h3>
+            <p>
+                Promote opportunities for scientific visits
+                and knowledge exchange between laboratories.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Collaborative Projects</h3>
+            <p>
+                Encourage new initiatives and collaborative
+                projects led by early-career researchers.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JOIN US -->
+
+<section class="join" id="join">
+
+    <h2>Join EuPark-ECR!</h2>
+
+    <p>
+        Are you an early-career researcher interested in
+        Parkinson's disease or related neurodegenerative
+        disorders? Become part of our European community!
+    </p>
+
+    <p style="margin-top:15px;">
+        Connect with fellow researchers, participate in
+        scientific activities, share your expertise and
+        help shape the future of Parkinson's research.
+    </p>
+
+    <a class="button"
+       href="mailto:eupark.ecr@gmail.com?subject=EuPark-ECR%20Membership">
+        Become a member
+    </a>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Interested in joining, collaborating or learning
+        more about our activities?
+    </p>
+
+    <p style="margin-top:20px;">
+        Email:
+        <a href="mailto:eupark.ecr@gmail.com">
+            eupark.ecr@gmail.com
+        </a>
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2027 EuPark-ECR | European Early-Career
+        Parkinson's Research Network
+    </p>
+
+    <p>
+        Connecting researchers. Advancing Parkinson's research.
+    </p>
+
+</footer>
+
+</body>
+</html>
