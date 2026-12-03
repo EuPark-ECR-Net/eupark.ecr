@@ -47,8 +47,9 @@ header {
 }
 
 .logo img {
-    height: 65px;
+    height: 95px;
     width: auto;
+    max-width: 260px;
     display: block;
     object-fit: contain;
 }
@@ -73,15 +74,13 @@ nav a:hover {
 /* HERO / BANNER */
 
 .hero {
-    position: relative;
-    min-height: 390px;
+    min-height: 420px;
     background-image:
         linear-gradient(
-            rgba(18,54,90,0.65),
-            rgba(18,54,90,0.65)
+            rgba(18,54,90,0.30),
+            rgba(18,54,90,0.30)
         ),
-        url("eupark-banner.jpg");
-
+        url("eupark-banner.png");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -271,11 +270,11 @@ footer a {
 /* MOBILE */
 
 @media (max-width: 750px) {
-
-    header {
-        flex-direction: column;
-        gap: 12px;
+    .logo img {
+        height: 75px;
+        max-width: 220px;
     }
+}
 
     .logo img {
         height: 55px;
